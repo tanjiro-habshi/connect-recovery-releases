@@ -1,12 +1,12 @@
 {
-    "version":  "4.8.9",
+    "version":  "4.9.0",
     "channel":  "stable",
-    "releaseDate":  "2026-10-20",
-    "windows":  "RecoveryHub-4.8.9-Setup.msi",
-    "android":  "ConnectRecovery-4.8.9-release.apk",
-    "windowsChecksum":  "ada6c4f06b81757a8c7fda44a9b1b259b44214c90087bf0c46c1a41d24241062",
-    "androidChecksum":  "f205f9993359d5b2d1b4ca6afa61da9a88220e0b169ae01ce4c92323ac828efa",
+    "releaseDate":  "2026-11-28",
+    "windows":  "RecoveryHub-4.9.0-Setup.msi",
+    "android":  "ConnectRecovery-4.9.0-release.apk",
+    "windowsChecksum":  "fa0941128d91d0b333883cc1f70a4899f6a59041d46eb4332ea640f11ac023e8",
+    "androidChecksum":  "c615d351939c5210c243e8020b0ae1f00f38f868db6203f71edda9f728c104b3",
     "minimumVersion":  "3.0.0",
-    "releaseNotes":  "Receipts that read \"PARTIALLY PAID\" against money paid in full are now repaired too.\n\n4.8.8 repaired receipts that had been credited nothing at all. This version also repairs the ones credited only part of their charge - the receipt showing \"Amount received 1,200, Settled so far 200\" where the 200 came from a later payment and the receipt\u0027s own 1,200 was never credited to it.\n\nAs before it takes a backup first, records what it did, and can be undone. Only a receipt\u0027s STATUS changes: no amount is altered, and no receipt is added or removed. A genuine part-payment is left exactly as it is, and so is a receipt whose money really did pay an older debt.\n",
-    "downloadBase":  "https://github.com/tanjiro-habshi/connect-recovery-releases/releases/download/v4.8.9"
+    "releaseNotes":  "Collectors can now see who has already paid, and nobody is asked to pay twice.\n\n- Customer list colours, from real payment records for the current month (Pakistan time): GREEN = paid (PAID AT OFFICE, COLLECTED BY \u003cNAME\u003e, PAID IN ADVANCE) - do not visit; AMBER = PARTIALLY PAID, with the remaining balance; RED = UNPAID, collection required. A new month starts RED again.\n- Opening a customer shows the latest payment: amount, date and time, Office or Mobile, who took it, and what remains.\n- When this month is already billed, New Payment opens on Old Balance Only. Collecting another collector\u0027s balance now clears it at the office automatically instead of billing the month a second time. Bill This Month is still available when genuinely needed.\n- Receipts print the customer\u0027s phone number as 03XXXXXXXXX, whatever format the customer list held (+92, spaces, hyphens, or a number Excel stored without its leading zero).\n- Re-importing a customer list no longer erases phone numbers or resets balances the office has already reconciled.\n- Fixes: deleting a receipt after a sync no longer counts earlier payments twice; a customer never borrows a household member\u0027s balance through a shared phone number; good write-off backups are no longer refused.\n\nUpdate the office computer (Recovery Hub) and every phone. Phones that are not updated keep working; they just do not show the new status.\n",
+    "downloadBase":  "https://github.com/tanjiro-habshi/connect-recovery-releases/releases/download/v4.9.0"
 }
